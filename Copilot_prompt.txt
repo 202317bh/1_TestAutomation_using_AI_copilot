@@ -1,0 +1,1 @@
+I have to create login page, stepdef page and feature file for https://www.saucedemo.com/.Give only for valid login and code should have reuable method.
